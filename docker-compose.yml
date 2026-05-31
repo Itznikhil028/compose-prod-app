@@ -1,0 +1,12 @@
+services:
+
+  web:
+    build: .
+    ports:
+      - "5006:5000"
+
+    depends_on:
+      - redis
+
+  redis:
+    image: redis
